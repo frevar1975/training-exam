@@ -42,8 +42,12 @@ training-exam/
 
 ## Añadir casos
 
-Crear una carpeta EX-002, EX-003, etc. dentro del curso correspondiente, enlazarla en el índice del curso y actualizar el catálogo. Usar diagramas propios, ejemplos ficticios, preguntas proporcionadas por el instructor, y distinguir evidencia real de simulación. No publicar contraseñas, tokens, IDs de entornos ni datos reales. No reproducir capturas de examen en el repositorio. Las respuestas son material de estudio, no garantía de contenido oficial ni de resultados en examen.
+Conservar el número de origen cuando el instructor lo indique: Question 11 se guarda como EX-011, Question 25 como EX-025, etc. No renumerar por orden de llegada. Crear la carpeta dentro del curso correspondiente, enlazarla en el índice del curso y actualizar el catálogo. Usar diagramas propios, ejemplos ficticios, preguntas proporcionadas por el instructor, y distinguir evidencia real de simulación. No publicar contraseñas, tokens, IDs de entornos ni datos reales. No reproducir capturas de examen en el repositorio. Las respuestas son material de estudio, no garantía de contenido oficial ni de resultados en examen.
 
 ## Primer caso
 
 [AB-650 · EX-001](courses/AB-650/cases/EX-001/index.html): Contoso, unidades administrativas dinámicas. Simulación local (seis equipos didácticos), tres afirmaciones Sí/No facilitadas por el instructor y ruta de lectura Microsoft Graph opcional. Duración sugerida de todo el caso: 15–20 minutos.
+
+## Question 11
+
+[AB-650 · Question 11 / EX-011](courses/AB-650/cases/EX-011/index.html): actualización de lista de distribución a grupo Microsoft 365. Arquitectura, cuatro situaciones prácticas, simulador de capacidades y elegibilidad, evaluación A–D y consulta Exchange opcional de solo lectura (15–20 min).
